@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowDown, ArrowRight } from "lucide-react";
 import { site } from "@/content/site";
+import HeroVideo from "./heroVideo";
 
 const metrics = [
   { value: "06", label: "Service areas" },
@@ -10,8 +11,10 @@ const metrics = [
 
 export default function HomeHero() {
   return (
-    <section className="border-b border-border">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section className="relative isolate overflow-hidden border-b border-border">
+      <HeroVideo />
+
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid min-h-[calc(100svh-5rem)] gap-12 py-16 lg:grid-cols-12 lg:gap-8 lg:py-20">
           <div className="flex flex-col justify-between lg:col-span-8">
             <div>
@@ -26,7 +29,7 @@ export default function HomeHero() {
                 The tech and growth team behind the business.
               </h1>
 
-              <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
+              <p className="mt-8 max-w-2xl text-lg leading-relaxed text-brand/80 sm:text-xl">
                 Websites, search, AI and operations. We build the systems that
                 bring in customers and keep the work moving.
               </p>
@@ -49,7 +52,7 @@ export default function HomeHero() {
               </div>
             </div>
 
-            <div className="mt-16 flex flex-col gap-5 border-t border-border pt-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+            <div className="mt-16 flex flex-col gap-5 border-t border-border pt-6 text-sm text-brand/80 sm:flex-row sm:items-center sm:justify-between">
               <p>
                 Based in Lagos. Working across the UK, US, Australia and
                 Nigeria.
@@ -69,16 +72,16 @@ export default function HomeHero() {
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent-ink">
                 One point of contact
               </p>
-              <p className="mt-5 max-w-xs text-lg leading-relaxed text-foreground">
+              <p className="mt-5 max-w-xs text-lg leading-relaxed text-brand">
                 Samuel leads the work end to end, with vetted specialists behind
                 every part.
               </p>
 
               <div className="mt-10 border-t border-border pt-5">
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-muted">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand">
                   Working across
                 </p>
-                <p className="mt-3 text-sm leading-relaxed text-muted">
+                <p className="mt-3 text-sm leading-relaxed text-brand">
                   United Kingdom · United States · Australia · Nigeria
                 </p>
               </div>
@@ -87,7 +90,7 @@ export default function HomeHero() {
             <dl className="mt-12 grid grid-cols-3 gap-4 border-t border-border pt-6">
               {metrics.map((metric) => (
                 <div key={metric.label}>
-                  <dt className="text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">
+                  <dt className="text-[10px] font-semibold uppercase tracking-[0.14em] text-brand/80">
                     {metric.label}
                   </dt>
                   <dd className="mt-2 font-display text-3xl font-bold tracking-tight text-brand sm:text-4xl">
