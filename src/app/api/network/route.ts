@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { site } from "@/content/site";
+import { sendNotification } from "@/lib/notifications";
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -121,6 +122,12 @@ export async function POST(request: Request) {
       { status: 502 },
     );
   }
+
+  await sendNotification({
+    apiKey,
+    subject: `New partner application from ${name}`,
+    text: `You have a mail from ${name} about ${service || "your services"}. Check your private mail to see more.`,
+  });
 
   return NextResponse.json({ ok: true });
 }
