@@ -6,7 +6,7 @@ export const site = {
   description:
     "Websites, SEO, email marketing, AI agents and automation for UK and US businesses. One point of contact, a team of specialists.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://zhirmitech.com",
-  email: "samuel@zhirmitech.com",
+  email: "zhirmitech@gmail.com",
   phone: "+234 704 363 5009",
   phoneHref: "tel:+2347043635009",
   location: "Lagos, Nigeria",

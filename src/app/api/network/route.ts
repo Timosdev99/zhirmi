@@ -107,7 +107,7 @@ export async function POST(request: Request) {
     body: JSON.stringify({
       from:
         process.env.RESEND_FROM_EMAIL ??
-        "Zhirmitech Website <website@zhirmitech.com>",
+        "Zhirmitech <onboarding@resend.dev>",
       to: [process.env.CONTACT_TO_EMAIL ?? site.email],
       reply_to: email,
       subject: `New partner application from ${name}`,

@@ -71,8 +71,8 @@ export default function PrivacyPage() {
           You have the right to access, correct, delete or restrict the use of
           your personal data, and to object to processing or request
           portability. To exercise any of these rights, email{" "}
-          <a href="mailto:samuel@zhirmitech.com" className="text-accent-ink underline">
-            samuel@zhirmitech.com
+          <a href="mailto:zhirmitech@gmail.com" className="text-accent-ink underline">
+            zhirmitech@gmail.com
           </a>
           .
         </p>
