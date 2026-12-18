@@ -60,7 +60,7 @@ export default function HeroVideo() {
         <video
           key={variant}
           ref={videoRef}
-          className="h-full w-full object-cover opacity-80 brightness-75 motion-reduce:hidden"
+          className="h-full w-full scale-105 object-cover opacity-70 brightness-75 blur-[2px] motion-reduce:hidden"
           poster={source.poster}
           autoPlay
           muted
@@ -72,8 +72,13 @@ export default function HeroVideo() {
         </video>
       )}
 
-      <div className="absolute inset-0 bg-brand/30" />
-      <div className="absolute inset-0 bg-background/30 lg:bg-gradient-to-r lg:from-background lg:via-background/60 lg:to-brand/45" />
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            "linear-gradient(to bottom, rgba(8, 20, 40, 0.75), rgba(8, 20, 40, 0.9))",
+        }}
+      />
     </div>
   );
 }
